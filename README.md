@@ -2,7 +2,7 @@
 Hi! I'm Ihor Yurovskyi, a Front-End Developer.
 
 Passionate about programming, I'm excited to share my repository with you. It's my personal creative lab — a place where I explore new ideas, experiment with code, and put my skills to the test.
-My goal is to keep learning, growing, and becoming a better developer. I even try to compete with artificial intelligence (just kidding!).
+My goal is to keep learning, growing, and becoming a better developer. I even try to compete with artificial intelligence (just kidding).
 I'm currently open to new opportunities and professional connections. Feel free to reach out — I'd be happy to connect!
 
 <!--
